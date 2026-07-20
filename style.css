@@ -1,0 +1,18 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin-top: 50px;
+}
+
+#screen {
+    width: 150px;
+    height: 30px;
+    font-size: 20px;
+    text-align: right;
+}
+
+button {
+    width: 50px;
+    height: 40px;
+    font-size: 18px;
+}
